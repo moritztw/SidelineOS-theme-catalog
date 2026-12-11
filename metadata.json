@@ -1,0 +1,6 @@
+{
+  "name": "SidelineOS Catalog Studio",
+  "description": "Erstelle, validiere und exportiere ein vollständiges SidelineOS-theme-catalog Repository für Theme Engine 2.0 inklusive SHA-256-Hashes, WCAG-Prüfung und GitHub-Actions-CI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

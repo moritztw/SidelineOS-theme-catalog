@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:37:44.542Z",
+  "themes": [
+    {
+      "id": "nordic-frost",
+      "name": "Nordic Frost (Hell)",
+      "beschreibung": "Kühles skandinavisches Eisblau mit transluzenten Glas-Karten, dezentem Radial-Glow und klarer Geometrie.",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/nordic-frost.json",
+      "sha256": "e2be038bbd067f412d32646b074df3ede071d6f73ea65251c9d7ec5e8baffebd"
+    },
+    {
+      "id": "sunset-clay",
+      "name": "Sunset Clay (Hell)",
+      "beschreibung": "Warme Terrakotta- und Pergament-Oberfläche mit Lora-Serifen, weichen Buttons und dezenter Lichtstimmung.",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/sunset-clay.json",
+      "sha256": "34467b9dcb24369782811606b8efdeb05c8bf607f5552c0079ac269473068045"
+    },
+    {
+      "id": "forest-turf",
+      "name": "Forest Turf (Dunkel)",
+      "beschreibung": "Tiefgrünes Flutlicht- und Rasen-Theme mit Smaragd-Akzenten und feinem Punktraster für Taktik-Sessions am Abend.",
+      "colorScheme": "dark",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/forest-turf.json",
+      "sha256": "01fd93e4728e4273c39378ce643617049505cee26b0de3f9f8ab2ffe49b5690d"
+    },
+    {
+      "id": "flutlicht-slate",
+      "name": "Flutlicht Slate (Dunkel)",
+      "beschreibung": "Präzises Nacht-Taktik-Theme in kühlem Schiefergrau mit technischem Linienraster, Barlow-Condensed-Überschriften und hohem Kontrast.",
+      "colorScheme": "dark",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/flutlicht-slate.json",
+      "sha256": "2dfeef6fc243fd1b208ef9f724957138f8f122351bbebd08ab3875e1d28d5095"
+    },
+    {
+      "id": "kreide-brutalist",
+      "name": "Kreide Brutalist (Hell)",
+      "beschreibung": "Klares, kontrastreiches Spieltags-Papier mit 2px-Konturen, harten Schatten und markanter Fraunces-Typografie für den Außeneinsatz.",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/kreide-brutalist.json",
+      "sha256": "811d388e9bb68b0037bf958c810f8f2d0eae8a6e15152992f97c485e4068f63a"
+    },
+    {
+      "id": "ashe-warm",
+      "name": "Ashe Warm Paper (Hell)",
+      "beschreibung": "Ruhiges Elfenbein- und Sandstein-Editorial mit Serif-Überschriften und feinem Punktraster (Ashe-inspiriert).",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/ashe-warm.json",
+      "sha256": "b2143441aa410b9c74d20ae211e560079213597f5ececd2170195846f373f492"
+    },
+    {
+      "id": "generatepress-clean",
+      "name": "Clean Press (Hell)",
+      "beschreibung": "Minimalistisch, luftiges Off-White mit weichen Schatten und klarer Typografie (GeneratePress-inspiriert).",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/generatepress-clean.json",
+      "sha256": "ff2f0f6accaf98c5f44e8b25a838413e074672a6c867d624065b62c6e2a20b1d"
+    },
+    {
+      "id": "matchday-glass",
+      "name": "Matchday Glass (Dunkel)",
+      "beschreibung": "Transluzente Analyse-Oberfläche mit Glas-Karten, feinem Raster-Backdrop und kompakter Dichte.",
+      "colorScheme": "dark",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/matchday-glass.json",
+      "sha256": "7d3d972418d1b05ba1aa4206df8a4afacef6b20993740e9b02d559957b3cd5c9"
+    },
+    {
+      "id": "outdoor-high-contrast",
+      "name": "Outdoor High-Contrast (Hell)",
+      "beschreibung": "Maximaler Kontrast mit 2px-Rahmen, harten Schatten und reduzierter Bewegung für direkte Sonne am Spielfeldrand.",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/outdoor-high-contrast.json",
+      "sha256": "c579943dca1536e05ad94967c50ad8dba15febae823dbc1853b25263785246cb"
+    },
+    {
+      "id": "pitch-oled",
+      "name": "Pitch OLED (Dunkel)",
+      "beschreibung": "Tiefschwarzes Dark-Theme mit dezentem Radial-Glow und Outline-Aktionen für abgedunkelte Film-Rooms.",
+      "colorScheme": "dark",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/pitch-oled.json",
+      "sha256": "77e6a10f3e018e32a2c99cb2476291102fe15823b8f661f3b1ac978fd0a912ed"
+    },
+    {
+      "id": "sideline-daylight",
+      "name": "Sideline Daylight (Hell)",
+      "beschreibung": "Ausgewogenes, kontrastreiches Light-Theme mit sanften Erhöhungen für helle Räume und Tageslicht.",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/sideline-daylight.json",
+      "sha256": "230f2f38d385bdf3e4ba5beb4a5dcc0f38bddb0319ee496a8b0d8276e1484a45"
+    },
+    {
+      "id": "smartmag-editorial",
+      "name": "SmartMag Editorial (Dunkel)",
+      "beschreibung": "Scharfes Graphit-Design mit Editorial-Rot, kantigen Radien und kompakter Datendichte (SmartMag-inspiriert).",
+      "colorScheme": "dark",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/smartmag-editorial.json",
+      "sha256": "81a3ab87953e02f3679f21a791307934eb3ac896ad4fa9b1202784e1bda8fd63"
+    },
+    {
+      "id": "studio-flow",
+      "name": "Studio Flow (Hell)",
+      "beschreibung": "Modernes, weiches Studio-Design mit großen Radien, sanftem Farbverlauf und markanten Display-Überschriften (Divi-inspiriert).",
+      "colorScheme": "light",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/studio-flow.json",
+      "sha256": "1c2199e25ae6d52d84c9afef327fdf177fb7243c6972a216930e3d039f1a4250"
+    },
+    {
+      "id": "tactics-blueprint",
+      "name": "Tactics Blueprint (Dunkel)",
+      "beschreibung": "Tiefblaues Taktiktafel-Design mit präzisem 24px-Raster, Outline-Buttons und technischer Typografie.",
+      "colorScheme": "dark",
+      "version": "1.0.0",
+      "minThemeEngineVersion": 2,
+      "themePath": "themes/tactics-blueprint.json",
+      "sha256": "f48adf14993022f6de3223140ac556c610d031d3a4226d77b86b1485c3c641de"
+    }
+  ]
+}
